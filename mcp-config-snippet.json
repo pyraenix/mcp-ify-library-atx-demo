@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "string-utils": {
+      "command": "python",
+      "args": ["src/mcp_server.py"],
+      "cwd": "/path/to/project"
+    }
+  }
+}
